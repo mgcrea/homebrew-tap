@@ -7,8 +7,8 @@
 # The two placeholders below are substituted by that job from the artifact it
 # just built and checksummed.
 cask "cupertino" do
-  version "1.47.0"
-  sha256 "1789f9406e4bada8ccd381c5974921751bf05b242d11e14ea133f0cec65c8286"
+  version "1.48.0"
+  sha256 "a926a0c3b6dd99ed82ea23fb0096e08d049590d5b112bc700ce79ffbefae8a82"
 
   url "https://github.com/mgcrea/cupertino/releases/download/app-v#{version}/Cupertino.zip",
       verified: "github.com/mgcrea/cupertino/"
